@@ -1,0 +1,39 @@
+{
+  "name": "opencode-loadout",
+  "version": "0.1.0",
+  "description": "One place to see and manage OpenCode MCP servers, skills, and your loadout.",
+  "type": "module",
+  "private": true,
+  "exports": {
+    ".": "./src/server.ts",
+    "./rpc": "./src/rpc.ts",
+    "./tui": "./src/tui/index.tsx"
+  },
+  "bin": {
+    "loadout": "./src/cli/index.ts",
+    "opencode-loadout": "./src/cli/index.ts"
+  },
+  "scripts": {
+    "loadout": "bun run src/cli/index.ts",
+    "test": "bun test",
+    "typecheck": "tsc --noEmit"
+  },
+  "peerDependencies": {
+    "@opencode/plugin": ">=2.4.4",
+    "@opentui/core": ">=0.8.0",
+    "@opentui/solid": ">=0.8.0",
+    "solid-js": ">=1.9.0"
+  },
+  "devDependencies": {
+    "@opencode/plugin": "2.4.4",
+    "@opencode/theme": "2.4.4",
+    "@opentui/core": "0.9.19",
+    "@opentui/solid": "0.9.19",
+    "@types/bun": "^1.5.0",
+    "solid-js": "1.9.17",
+    "typescript": "^7.1.2"
+  },
+  "dependencies": {
+    "jsonc-parser": "^3.3.1"
+  }
+}

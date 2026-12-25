@@ -1,0 +1,8 @@
+node_modules/
+dist/
+*.log
+.DS_Store
+*.loadout-bak.*
+.*.loadout-tmp-*
+
+.opencode/

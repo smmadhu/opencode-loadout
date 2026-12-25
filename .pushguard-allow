@@ -1,0 +1,15 @@
+# Push-guard allowlist: fake credentials in test fixtures and {env:...} examples.
+# These are placeholders, not real secrets.
+path:.pushguard-allow
+text:API_KEY='\{env:MY_KEY\}'
+text:API_KEY:\s*"ENVSECRET"
+text:TOKEN:\s*"?\{env:LOADOUT_TEST_UNSET_VAR\}
+text:TOKEN:\s*"?\{env:TOKEN\}
+text:API_KEY:\s*"the-real-value"
+text:API_KEY:\s*"?\{env:API_KEY\}
+text:API_KEY:\s*"realsecretvalue"
+text:API_KEY:\s*"LITERALENV"
+text:password\s*=\s*"test-password"
+text:TOKEN:\s*"?\{env:LOADOUT_TUI_UNSET\}
+text:line\.text\.includes\("TOKEN="\)
+text:line\.text\.includes\("SECRET="\)
