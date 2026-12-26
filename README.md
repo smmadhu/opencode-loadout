@@ -16,9 +16,6 @@ It comes in two parts, both using the same code underneath:
 - **`/loadout` page** inside the OpenCode TUI
 - **`loadout` command** for the terminal, scripts and CI
 
-> Still a prototype (v0.1.0). It works and has tests, but it is not on npm yet, so you
-> install it directly from GitHub. Built and tested against OpenCode 2.4.4.
-
 ## Contents
 
 - [What you get](#what-you-get)
@@ -30,8 +27,6 @@ It comes in two parts, both using the same code underneath:
 - [Secrets](#secrets)
 - [Which config wins](#which-config-wins)
 - [What doctor checks](#what-doctor-checks)
-- [What it cannot do yet](#what-it-cannot-do-yet)
-- [What's next](#whats-next)
 - [Development](#development)
 
 ## What you get
@@ -395,29 +390,6 @@ cannot unblock what your company config has blocked.
 
 Every message has a code like `mcp.env.unset`. The full list is in
 [docs/REFERENCE.md](docs/REFERENCE.md#diagnostic-codes).
-
-## What it cannot do yet
-
-- No OAuth sign-in from the page.
-- No switching a global server off for just one project.
-- Skills from HTTP catalogs are listed as a source but not downloaded.
-- MCP options like `timeout`, `cwd`, `protocol` and `oauth` are kept when you edit, but to
-  change them you have to open the config file.
-- MCP tools need the plugin loaded and OpenCode running. If `loadout tools` fails, try
-  `opencode service restart`.
-- Offline, the Projects view shows only the current project.
-- Permissions set per agent are shown, but not used when working out tool access.
-
-More small ones are in
-[docs/REFERENCE.md](docs/REFERENCE.md#known-limitations-steps-13).
-
-## What's next
-
-- **Named loadouts**: save a set of servers and skills, like `frontend` or `work`, and
-  switch between them. This is the main one, and where the name comes from.
-- Share a loadout with your team.
-- Show how much context each server and skill is using.
-- Fetch skills from HTTP catalogs.
 
 ## Development
 
