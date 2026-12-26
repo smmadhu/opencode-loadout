@@ -9,6 +9,8 @@ working you end up opening files one by one. With this you type `/loadout` and s
 it: what is loaded, which file it came from, and what is broken. You can fix most of it
 from the same screen.
 
+![opencode-loadout demo](docs/demo.gif)
+
 It comes in two parts, both using the same code underneath:
 
 - **`/loadout` page** inside the OpenCode TUI
